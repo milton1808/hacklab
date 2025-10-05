@@ -1,1 +1,1 @@
-console.log("Ejecutado el script");
+alert(2);
